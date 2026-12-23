@@ -54,7 +54,7 @@ rung exactly once.
 
 There are no recordings. Each bell is built from eleven partials, including the
 minor third that makes a bell sound like a bell, plus an echo for the tower. I
-can measure that it doesn't clip, but I can't hear it, so your ears are the
+checked the levels on four bells, but I can't hear it, so your ears are the
 first real test.
 
 ## Files
